@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport"    content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Joey — Sports Scientist building athlete monitoring systems for Zimbabwean sport, including GUNDA for the National Sports Academy of Zimbabwe.">
+	<meta name="author"      content="Joey">
+
+	<title>Joey — Sports Scientist</title>
+
+	<link rel="shortcut icon" href="assets/images/gt_favicon.png">
+
+	<!-- Bootstrap itself -->
+	<link href="https://netdna.bootstrapcdn.com/bootstrap/3.0.3/css/bootstrap.min.css" rel="stylesheet" type="text/css">
+
+	<!-- Custom styles -->
+	<link rel="stylesheet" href="assets/css/magister.css">
+
+	<!-- Fonts -->
+	<link href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+	<link href='https://fonts.googleapis.com/css?family=Wire+One' rel='stylesheet' type='text/css'>
+</head>
+
+<!-- dark theme (matches the moody background photo); add "theme-invert" back if you swap to a bright photo -->
+<body class="text-shadows">
+
+<nav class="mainmenu">
+	<div class="container">
+		<div class="dropdown">
+			<button type="button" class="navbar-toggle" data-toggle="dropdown"><span class="icon-bar"></span> <span class="icon-bar"></span> <span class="icon-bar"></span> </button>
+			<ul class="dropdown-menu" role="menu" aria-labelledby="dLabel">
+				<li><a href="#head" class="active">Hello</a></li>
+				<li><a href="#about">About</a></li>
+				<li><a href="#themes">Work</a></li>
+				<li><a href="#contact">Contact</a></li>
+			</ul>
+		</div>
+	</div>
+</nav>
+
+
+<!-- Main (Home) section -->
+<section class="section" id="head">
+	<div class="container">
+
+		<div class="row">
+			<div class="col-md-10 col-lg-10 col-md-offset-1 col-lg-offset-1 text-center">
+
+				<h1 class="title">Joey</h1>
+				<h2 class="subtitle">Sports Scientist</h2>
+
+				<h3 class="tagline">
+					I build the athlete monitoring systems Zimbabwean sport has been missing.<br>
+					Load management, talent identification, and the software that gets both into a coach's hands in time to matter.
+				</h3>
+
+				<p><a href="#themes" class="btn btn-default btn-lg">See my work</a> <a href="#contact" class="btn btn-primary btn-lg">Get in touch</a></p>
+
+			</div>
+		</div>
+
+	</div>
+</section>
+
+<!-- Second (About) section -->
+<section class="section" id="about">
+	<div class="container">
+
+		<h2 class="text-center title">About me</h2>
+		<div class="row">
+			<div class="col-sm-4 col-sm-offset-2">
+				<span class="eyebrow">Background</span>
+				<h5><strong>HBScSSM, Sports Science<br></strong></h5>
+				<p>I'm reading for an honours degree in Sports Science, in the Faculty of Science and Engineering — physiology, biomechanics, and performance analysis on the same syllabus. The question that actually keeps me building: how does a national sports academy know, in real time, which athlete is one session away from injury?</p>
+				<p>That question became <strong>GUNDA</strong>, a WhatsApp-native athlete monitoring platform I've been building for the National Sports Academy of Zimbabwe — and my dissertation.</p>
+			</div>
+			<div class="col-sm-4">
+				<span class="eyebrow">Toolkit</span>
+				<h5><strong>What I build with<br></strong></h5>
+				<div class="fact-row"><span class="k">Systems</span><span class="v">Next.js · TypeScript · Supabase · n8n</span></div>
+				<div class="fact-row"><span class="k">Analysis</span><span class="v">Recharts · Chart.js · Power BI · NVivo</span></div>
+				<div class="fact-row"><span class="k">Load model</span><span class="v">EWMA · 21-day ACWR baseline</span></div>
+				<p style="margin-top:18px;"><a href="mailto:hello@example.com">Email</a> / <a href="https://wa.me/263000000000">WhatsApp</a> / <a href="#">LinkedIn</a></p>
+			</div>
+		</div>
+	</div>
+</section>
+
+<!-- Third (Work) section -->
+<section class="section" id="themes">
+	<div class="container">
+
+		<h2 class="text-center title">Selected work</h2>
+		<p class="lead text-center">
+			Systems built for real academy and club use —<br>
+			not just the lab.
+		</p>
+		<div class="row">
+			<div class="col-sm-4 col-sm-offset-2">
+				<div class="thumbnail work-card">
+					<div class="caption">
+						<span class="tag">Flagship · NSAZ</span>
+						<h3>GUNDA</h3>
+						<p>A WhatsApp-integrated athlete monitoring platform: the WhatsApp Business API and an n8n pipeline feed Supabase, powering ACWR gauges, wellness radar charts, and risk alerts. Visuals draw on Great Zimbabwe's geometric aesthetic and the flag's colours.</p>
+						<div class="stack"><span>Next.js</span><span>Supabase</span><span>n8n</span><span>Recharts</span></div>
+					</div>
+				</div>
+			</div>
+			<div class="col-sm-4">
+				<div class="thumbnail work-card">
+					<div class="caption">
+						<span class="tag">Module</span>
+						<h3>Talent ID Scoring Tool</h3>
+						<p>A scoring engine built on African-calibrated youth performance norms, with Chart.js visualisations so scouts compare athletes against benchmarks that reflect the actual talent pool.</p>
+						<div class="stack"><span>Chart.js</span><span>Custom norms</span></div>
+					</div>
+				</div>
+			</div>
+			<div class="col-sm-4 col-sm-offset-2">
+				<div class="thumbnail work-card">
+					<div class="caption">
+						<span class="tag">Module</span>
+						<h3>Team Communication Hub</h3>
+						<p>WhatsApp-native attendance tracking and session feedback, wired through n8n so coaches capture data inside a conversation they were already having.</p>
+						<div class="stack"><span>WhatsApp API</span><span>n8n</span></div>
+					</div>
+				</div>
+			</div>
+			<div class="col-sm-4">
+				<div class="thumbnail work-card">
+					<div class="caption">
+						<span class="tag">Custom visual</span>
+						<h3>Power BI Athlete Metrics Visual</h3>
+						<p>A custom Power BI visual surfacing athlete performance metrics natively inside the reporting tools federations and academies already run their operations on.</p>
+						<div class="stack"><span>Power BI</span><span>pbiviz</span></div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+	</div>
+</section>
+
+<!-- Fourth (Contact) section -->
+<section class="section" id="contact">
+	<div class="container">
+
+		<h2 class="text-center title">Get in touch</h2>
+
+		<div class="row">
+			<div class="col-sm-8 col-sm-offset-2 text-center">
+				<p class="lead">Working on athlete monitoring, talent ID, or performance systems?</p>
+				<p>I'm open to conversations with academies, clubs, and federations — or dissertation collaboration.</p>
+				<p><b>hello@example.com</b><br><br></p>
+				<ul class="list-inline list-social">
+					<li><a href="https://wa.me/263000000000" class="btn btn-link"><i class="fa fa-comments fa-fw"></i> WhatsApp</a></li>
+					<li><a href="#" class="btn btn-link"><i class="fa fa-linkedin fa-fw"></i> LinkedIn</a></li>
+					<li><a href="#" class="btn btn-link"><i class="fa fa-github fa-fw"></i> Github</a></li>
+				</ul>
+			</div>
+		</div>
+
+	</div>
+</section>
+
+
+<!-- Load js libs only when the page is loaded. -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
+<script src="https://netdna.bootstrapcdn.com/bootstrap/3.0.3/js/bootstrap.min.js"></script>
+<script src="assets/js/modernizr.custom.72241.js"></script>
+<!-- Custom template scripts -->
+<script src="assets/js/magister.js"></script>
+</body>
+</html>
